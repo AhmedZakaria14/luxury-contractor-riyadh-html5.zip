@@ -1,6 +1,10 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+  RewriteRule ^gallery/?$ seo-route-gallery.html [L]
+  RewriteRule ^restoration-contractor-riyadh/?$ seo-route-restoration-contractor-riyadh.html [L]
+  RewriteRule ^epoxy-contractor-riyadh/?$ seo-route-epoxy-contractor-riyadh.html [L]
+  RewriteRule ^painting-profile-contractor-riyadh/?$ seo-route-painting-profile-contractor-riyadh.html [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^ index.html [L]
